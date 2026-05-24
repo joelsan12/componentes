@@ -1,0 +1,10 @@
+<app-header title="Button" color="dark"></app-header>
+
+<ion-content color="dark">
+  <div style="padding: 16px;">
+    <ion-button *ngFor="let item of menuItems" expand="block" color="primary">
+      <ion-icon slot="start" [name]="item.icono"></ion-icon>
+      {{ item.label }}
+    </ion-button>
+  </div>
+</ion-content>

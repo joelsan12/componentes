@@ -1,0 +1,15 @@
+<ion-header>
+  <ion-toolbar [color]="color">
+    <ion-buttons slot="start">
+      <ion-button (click)="goBack()" class="back-btn">
+        <ion-icon slot="icon-only" name="arrow-back-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+
+    <ion-title>{{ title }}</ion-title>
+
+    <ion-buttons slot="end" *ngIf="showEndSlot">
+      <ng-content select="[slot=end]"></ng-content>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>

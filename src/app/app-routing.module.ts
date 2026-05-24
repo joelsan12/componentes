@@ -11,6 +11,14 @@ const routes: Routes = [
     redirectTo: 'home',
     pathMatch: 'full'
   },
+  {
+    path: 'avatar-demo',
+    loadChildren: () => import('./pages/avatar-demo/avatar-demo.module').then( m => m.AvatarDemoPageModule)
+  },
+  {
+    path: 'button-demo',
+    loadChildren: () => import('./pages/button-demo/button-demo.module').then( m => m.ButtonDemoPageModule)
+  },
 ];
 
 @NgModule({

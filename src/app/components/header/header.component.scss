@@ -1,0 +1,19 @@
+ion-toolbar {
+  --min-height: 56px;
+}
+
+.back-btn {
+  --color: #ffffff;
+  --padding-start: 8px;
+  --padding-end: 8px;
+
+  ion-icon {
+    font-size: 22px;
+  }
+}
+
+ion-title {
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 0.3px;
+}
